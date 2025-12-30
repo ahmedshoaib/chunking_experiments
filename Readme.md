@@ -1,9 +1,3 @@
-Below is a **clean, research-oriented README** you can drop straight into your repo.
-It’s written to reflect the *actual intent* of what you’re doing (representation engineering **before** RAG / layout models), not a generic OCR project.
-
-You can copy-paste this as `README.md`.
-
----
 
 # Chunking Before RAG: Representation Engineering for Documents
 
