@@ -1,0 +1,9 @@
+pytesseract
+pillow
+pdf2image
+opencv-python
+transformers
+torch
+paddlepaddle
+#-gpu
+paddleocr
